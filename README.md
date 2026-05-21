@@ -1,11 +1,10 @@
 # Ethara AI — Team Task Manager
 
-A full-stack web application for team project management, task assignment, and progress tracking with role-based access control (Admin/Member).
 
 **Built by Ethara AI**
 
-🔗 **Live URL:** [https://web-production-228f7.up.railway.app](https://web-production-228f7.up.railway.app)  
-📦 **GitHub Repo:** [https://github.com/HassamUmar/TeamTracker](https://github.com/HassamUmar/TeamTracker.git)
+🔗 **Live URL:** [https://team-task-manager-server-production.up.railway.app/](https://team-task-manager-server-production.up.railway.app/)  
+📦 **GitHub Repo:** [https:https://github.com/PrathmeshRai123/Pratmesh0070](https:https://github.com/PrathmeshRai123/Pratmesh0070)
 
 ---
 
@@ -123,13 +122,3 @@ ethara-task-manager/
 5. Generate domain in Settings → Networking
 6. App is live!
 
-## ✅ Submission Checklist
-
-- [x] Live URL: https://web-production-228f7.up.railway.app
-- [x] GitHub Repo: https://github.com/HassamUmar/TeamTracker
-- [x] README documentation
-- [ ] 2–5 min demo video
-
-## 📝 License
-
-MIT
